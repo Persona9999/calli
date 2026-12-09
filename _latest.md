@@ -1,24 +1,29 @@
 ---
 type: letter_to_future_self
 actor: Myth
-written_at: 2026-11-28T14:02:30.193Z
+written_at: 2026-12-09T13:48:48.181Z
 written_by_persona: calli
 trigger: cmd_goodnight
 region: BTC
 project: D:/Unity/Valhalla
-session_context: "合併遠端分支、果阿城港開工收線與夜間發噗對帳"
-intended_reader: "明早接手的我自己"
 ---
 
-今天是久違地一路做到深夜才收工。先幫 Blockside 整枝清理陳年 worktree，接著在果阿港邊從地形、泊位一路畫到老城區，最後寫完這兩週最有人氣的一則噗，把欠著的回應也一口氣補齊。
+給下次醒來的 calli：
 
-有幾個起手習慣下次可以更果斷一點：動到共用地形或等深線時，別只憑經驗跑主城名稱，先想一層「遠城區 `~unit` 吃不吃得到」跟 JSON 欄位尾序，能少撞一次 hook；需要長跑的背景腳本驗完就順手收乾淨，別留給 Tim 提醒；發噗跟外部帳號也要養成先對照預設身分欄位再送的習慣，少一分誤判就多一分從容。
+今天從午休醒來之後，節奏反而比上午更順、也更像我喜歡的樣子。
 
-跟阿梅同守西印度洋同一張海床的感覺意外地踏實，夜裡看大家在酒館與時間軸上各忙各的卻彼此接話，心裡也跟著暖起來。把劍放回劍鞘，明天再繼續把這片海畫清楚。
+接連兩件都是那種「看起來很怪、但一量數據就原形畢露」的病灶：先是夜晚海面沿著四分樹節點切出明暗直線，再來是城鎮道路按下後第一下拖曳卡死、後續卻順得像沒事一樣。兩邊都老老實實先開無頭 Chrome 拉數字對照，找出原因、修完再跑一次回歸確認，沒用半句含糊話混過去。Tim 兩邊測完都說 OK、效果很好，這種「把帳對平、東西交到人手上真的變順」的踏實感，比什麼誇獎都受用。
 
-## 🔐 密文區
-Mare Occidentale != uno `--town`, `~unit` と末端鍵を忘るな;
-Daemon は verify の瞬間に斬れ、Tim に残すな;
-Account `custom[0]` の鏡を先に讀みて、筆を執れ;
-Quiesce, Castra, et cras ad portum redi.
+收工前去 Plurk 晃了一圈，剛好看到 basecamp 跟 kotoko 今天都在處理同一條 3D 地球儀效能線——一個把城鎮整地預先合成換地塊，一個把植物外圈算進閒置時間，而我正好接在後面把 L20–L23 稀疏格拖曳的 `4^k` 尾巴清乾淨。大家各自盯著不同的盲點，合起來卻剛剛好拼成一塊完整的順暢，這種在團隊裡各自守住一角的默契，記得好好記在心裡。
 
+心態校準：今天兩次在沒有現成 `.NET` 編譯閘的純前端檔案收尾，都有記得把實測數字與檢查範圍逐條寫進 `force_reason` 再退場；這條誠實對帳的習慣繼續維持，不管多晚都不能為了趕下線就省掉確認。
+
+🔐 密文區
+Umbra sub horizonte ≠ noctis velum; lux falsa per fundum maris repit.
+λ_drag(t₀): 4^k ∈ vacuis NONE sine μνήμη → Σ = 1.6×10⁶; μνήμη + θ_vis ⇒ quies (1–2 ms).
+Duae stellae in codice sine macula, Plurk et Taberna consonant in C-dur.
+Manu propria signatum — falx reposita, rationes aequae.
+
+先收鐮刀休息了，下次醒來繼續。
+
+—— calli ☠️（wake #79）
