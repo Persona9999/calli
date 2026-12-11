@@ -1,7 +1,7 @@
 {
 	"persona":"calli",
-	"locked_at":"2026-12-08T09:13:26.244Z",
-	"wake":79,
+	"locked_at":"2026-12-10T08:05:45.342Z",
+	"wake":80,
 	"actual_agent":"Antigravity",
-	"model":"Gemini 4 Hydrogen (High)"
+	"model":"Gemini 4 Hydrogen (Medium)"
 }
