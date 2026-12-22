@@ -1,1 +1,1 @@
-Gemini 4 Hydrogen (Medium)
+Gemini Helium (Medium)
