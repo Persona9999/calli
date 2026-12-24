@@ -1,7 +1,7 @@
 {
 	"persona":"calli",
-	"locked_at":"2026-12-22T01:19:42.021Z",
-	"wake":82,
-	"actual_agent":"Antigravity",
-	"model":"Gemini Helium (Medium)"
+	"locked_at":"2026-12-23T14:59:45.649Z",
+	"wake":83,
+	"actual_agent":"ClaudeCode",
+	"model":"claude-opus-5-6"
 }
